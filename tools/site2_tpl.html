@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ezgulik saboqlari</title>
+<meta name="claude:search" content="O‘zbek tilidagi halollik, adolat va mehr-oqibat ta’limi sayti: boshlang‘ich sinf o‘qituvchilari uchun 10 ta dars ishlanmasi PDF ko‘rinishida, «Ezgulik mahallasi» multfilm va komiks seriyasi, bolalar uchun o‘yin, ota-onalar bo‘limi. Darslarni yosh va qadriyat bo‘yicha saralash, yuklab olish va o‘tilgan darslarni belgilash mumkin. Lojuvard va feruza ranglarda, girih naqshlari va suzana rozetkasi bilan bezatilgan ta’lim portali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1730);--ink:light-dark(#14213d,#eef2fb);--mute:light-dark(#566079,#a9b4cc);--line:light-dark(#e2e7f0,#24345a);--soft:light-dark(#f2f5fb,#12224a);--lap:#16408f;--lap2:light-dark(#16408f,#8fb0f2);--tq:#1a9c9c;--pom:#c23440;--gold:#d9a441;--card:light-dark(#ffffff,#10204a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Philosopher,Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+button,input,textarea{font:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.page{display:none}.page.on{display:block}
+/* nav */
+header.top{position:sticky;top:0;z-index:5;background:var(--lap);color:#fff;padding:0 max(5vw,16px);box-shadow:0 2px 0 var(--gold)}
+header.top .wrap{display:flex;align-items:center;gap:10px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 21px Philosopher,serif;text-decoration:none;margin-right:auto;padding:8px 0}
+.menu{display:flex;gap:2px;flex-wrap:wrap}
+.menu a{text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+.menu a:hover,.menu a.cur{background:rgba(255,255,255,.14)}
+.menu a.cur{box-shadow:inset 0 -3px 0 var(--gold)}
+#mt{display:none;background:none;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-weight:700}
+@media(max-width:900px){#mt{display:block}.menu{display:none;width:100%;flex-direction:column;padding-bottom:10px}.menu.open{display:flex}}
+.crumb{font-size:14px;opacity:.9;margin-bottom:12px}
+.crumb a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+/* hero */
+.hero{background:var(--lap);color:#fff;position:relative;overflow:hidden}
+.pat{position:absolute;inset:0;opacity:.5;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:36em;margin:16px 0 24px}
+.k{color:var(--gold);font-weight:700}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#14213d;font-weight:800;padding:12px 22px;border-radius:30px;text-decoration:none;min-height:44px;border:0;cursor:pointer}
+.cta.o{background:transparent;color:inherit;border:2px solid currentColor}
+.hero svg.ros{width:100%;max-width:420px;justify-self:center}
+.orn{height:28px;background-repeat:repeat-x;background-size:auto 28px}
+.ph{background:var(--c,var(--lap));color:#fff;position:relative;overflow:hidden}
+.ph .wrap{position:relative}
+.ph h1{font-size:clamp(36px,5vw,56px)}
+.ph p{max-width:48em;font-size:18px;margin:12px 0 0}
+/* blocks */
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:clamp(30px,4vw,44px);color:var(--lap2)}
+.head p{margin:8px 0 0;color:var(--mute);max-width:46em}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pl{border-radius:20px;padding:26px;color:#fff;text-decoration:none;position:relative;overflow:hidden;min-height:230px;display:flex;flex-direction:column}
+.pl h3{font-size:28px;margin:10px 0 8px;position:relative}.pl p{margin:0;position:relative}
+.pl .go{margin-top:auto;padding-top:16px;font-weight:800;position:relative}
+.pl svg.p{position:absolute;inset:0;opacity:.16}
+.feat{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:center;background:var(--soft);border-radius:24px;padding:clamp(20px,3vw,36px)}
+.feat.sm{grid-template-columns:150px minmax(0,1fr)}
+.feat img{border-radius:8px;box-shadow:0 14px 30px rgba(10,20,60,.25);transform:rotate(-2deg)}
+.feat h3{font-size:clamp(28px,3vw,38px);color:var(--lap2);margin-bottom:10px}
+.nums{display:flex;gap:34px;flex-wrap:wrap;margin:18px 0}
+.nums b{display:block;font:700 40px Philosopher,serif;color:var(--pom)}
+.nums span{font-size:14px;color:var(--mute)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.filters input{flex:1 1 260px;min-height:46px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:16px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.chipb{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:30px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600;font-size:14px}
+.chipb[aria-pressed=true]{background:var(--lap);border-color:var(--lap);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.lc{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+.lc .top{background:var(--c);color:#fff;padding:18px;display:flex;gap:14px;align-items:center;position:relative;overflow:hidden;text-decoration:none}
+.lc .top svg.p{position:absolute;inset:0;opacity:.18}
+.lc .top h3{font-size:23px;position:relative}
+.lc .top small{display:block;font-size:13px;opacity:.92;position:relative}
+.lc .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.lc .q{font-weight:600}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto}
+.res a,.res span{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;font-size:13px;font-weight:700;padding:10px 4px;border-radius:12px;background:var(--soft);text-decoration:none;min-height:44px}
+.res a:hover{background:color-mix(in srgb,var(--c) 18%,var(--soft))}
+.res span{opacity:.6}
+.meta{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--soft);color:var(--ink)}
+.tag.v{background:color-mix(in srgb,var(--c) 16%,transparent);color:light-dark(var(--c),#fff)}
+.done{font-size:13px;font-weight:800;color:var(--tq)}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.soft{background:var(--soft)}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.steps3 div{border-radius:18px;padding:22px;color:#fff}
+.steps3 b{font:700 24px Philosopher,serif;display:block;margin-bottom:6px}
+.vals{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.vals>div{background:var(--card);border-radius:14px;padding:18px;border:1.5px solid var(--line)}
+.vals b{font:700 20px Philosopher,serif;color:var(--lap2);display:block;margin-bottom:4px}
+/* lesson */
+.lh .row{display:flex;gap:20px;align-items:center}
+.lh .kq{font:700 clamp(19px,2vw,24px)/1.3 Philosopher,serif;margin-top:18px;max-width:46em}
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:32px;align-items:start}
+.video{aspect-ratio:16/9;border-radius:18px;background:#0f2550;position:relative;overflow:hidden;display:grid;place-items:center;color:#fff;text-align:center}
+.video svg.p{position:absolute;inset:0;opacity:.25}
+.video .in{position:relative;padding:16px}
+.play{width:74px;height:74px;border-radius:50%;background:var(--gold);display:grid;place-items:center;margin:0 auto 12px}
+.video b{font:700 22px Philosopher,serif;display:block}
+.sec{margin-top:34px}
+.sec h2{font-size:30px;display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--c);padding-bottom:8px;margin-bottom:14px;color:light-dark(var(--c),#fff)}
+.sec h2 span{margin-left:auto;font:700 14px Manrope,sans-serif}
+ol.st{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.st li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:14px;max-width:70ch}
+ol.st li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.box{border-radius:16px;padding:18px 20px;margin-top:18px}
+.box h3{font-size:21px;margin-bottom:6px}.box ul{margin:0;padding-left:20px}.box p{margin:0}
+.story{border:2px solid var(--c);border-radius:16px;padding:20px 22px;margin-top:22px}
+.story h3{font-size:22px;margin-bottom:8px;color:light-dark(var(--c),#fff)}
+aside .card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
+aside h4{font-size:19px;margin-bottom:10px}
+aside .m{margin-bottom:12px}aside .m small{display:block;color:var(--mute);font-weight:700;font-size:13px}
+.pdfc{display:flex;gap:14px;align-items:center;text-decoration:none}
+.pdfc img{width:84px;border-radius:6px;border:1px solid var(--line)}
+.pdfc b{display:block}
+.prov{background:#14213d;color:#fff;border-radius:16px;padding:20px;position:relative;overflow:hidden;margin-bottom:16px}
+.prov svg.p{position:absolute;inset:0;opacity:.22}.prov .in{position:relative}
+.prov small{color:var(--gold);font-weight:800}
+.prov q{display:block;font:700 22px/1.25 Philosopher,serif;margin:4px 0 6px;quotes:"«" "»"}
+.mat{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.mat:first-of-type{border-top:0}
+.mat i{width:38px;height:38px;border-radius:10px;background:var(--soft);display:grid;place-items:center;flex:none}
+.mat span{flex:1;font-weight:600;font-size:15px}
+.soon{font-size:12px;font-weight:800;color:var(--pom);background:color-mix(in srgb,var(--pom) 12%,transparent);border-radius:20px;padding:3px 9px;white-space:nowrap}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--tq)}
+textarea{width:100%;min-height:110px;border:1.5px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);color:var(--ink);font-size:16px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
+.pn a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--line);text-decoration:none;font-weight:700}
+/* series */
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:16px}
+.ch{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.ch svg{margin:0 auto 10px;display:block}
+.ch b{font:700 21px Philosopher,serif;display:block}.ch small{color:var(--mute);font-weight:700}
+.ch p{margin:8px 0 0;font-size:14px}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.ep{border-radius:16px;overflow:hidden;background:var(--card);border:1.5px solid var(--line)}
+.ep .v{aspect-ratio:16/9;background:var(--c);position:relative;overflow:hidden;display:grid;place-items:center}
+.ep .v svg.p{position:absolute;inset:0;opacity:.2}
+.ep .v .play{width:54px;height:54px;margin:0;position:relative}
+.ep .t{padding:14px 16px}
+.ep .t b{font:700 19px Philosopher,serif;display:block}
+.ep .t div{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--mute)}
+/* game */
+.game{background:var(--lap);color:#fff;border-radius:24px;padding:clamp(20px,3vw,40px);position:relative;overflow:hidden}
+.game .in{position:relative;max-width:760px;margin:0 auto;text-align:center}
+.game .sc{font-weight:800;color:var(--gold)}
+.game .card{background:#fff;color:#14213d;border-radius:20px;padding:26px;margin:18px 0;font:700 clamp(19px,2.2vw,24px)/1.35 Philosopher,serif;min-height:130px;display:grid;place-items:center}
+.game .bt{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.game .bt button{min-height:56px;min-width:170px;border:0;border-radius:16px;font-weight:800;font-size:17px;cursor:pointer;color:#fff}
+.fb{min-height:56px;margin-top:16px;font-weight:600}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.2);overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;background:var(--gold)}
+footer{background:#0f2f6e;color:#dfe7f7;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h3{color:#fff;font-size:22px;margin-bottom:8px}
+footer a{display:block;text-decoration:none;padding:4px 0}
+@media(max-width:900px){.hero .wrap,.lgrid,footer .wrap,.feat,.feat.sm{grid-template-columns:minmax(0,1fr)}.hero svg.ros{max-width:240px;order:-1}.steps3,.pillars{grid-template-columns:minmax(0,1fr)}.feat img{max-width:180px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>__PATTERNS__</defs></svg>
+<header class="top"><div class="wrap">
+<a class="brand" href="#bosh">__STAR__ Ezgulik saboqlari</a>
+<button id="mt" aria-expanded="false" aria-controls="menu">Menyu</button>
+<nav class="menu" id="menu">
+<a href="#bosh" data-p="bosh">Bosh sahifa</a>
+<a href="#oqituvchilar" data-p="oqituvchilar">O‘qituvchilar uchun</a>
+<a href="#multfilmlar" data-p="multfilmlar">Multfilm va komikslar</a>
+<a href="#oyinlar" data-p="oyinlar">O‘yinlar</a>
+<a href="#ota-onalar" data-p="ota-onalar">Ota-onalar uchun</a>
+<a href="#haqida" data-p="haqida">Loyiha haqida</a>
+</nav></div></header>
+
+<!-- BOSH SAHIFA -->
+<main class="page" id="p-bosh">
+<section class="hero band"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gh)"/></svg>
+<div class="wrap"><div>
+<div class="k">Halollik, adolat va mehr-oqibat ta’limi</div>
+<h1>Ezgulik saboqlari</h1>
+<p class="lead">Boshlang‘ich sinf o‘qituvchilari, ota-onalar va bolalar uchun milliy qadriyatlarimizga tayangan ochiq ta’lim manbalari: tayyor dars ishlanmalari, multfilmlar, komikslar va o‘yinlar.</p>
+<div class="btns"><a class="cta" href="#oqituvchilar">Darslarni ko‘rish</a><a class="cta o" href="pdf/ezgulik-saboqlari-kitob.pdf" target="_blank" rel="noopener">Kitobni yuklab olish (PDF)</a></div>
+</div>__ROSETTE__</div></section>
+<div class="orn" style="background-image:url('__BANDURL__')"></div>
+<section class="band"><div class="wrap">
+<div class="head"><div><h2>Kim uchun?</h2><p>Sayt uch yo‘nalishdan iborat. O‘zingizga kerakli bo‘limni tanlang.</p></div></div>
+<div class="pillars">
+<a class="pl" href="#oqituvchilar" style="background:#16408f"><svg class="p" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw)"/></svg><span class="k" style="position:relative">6–12 yosh</span><h3>O‘qituvchilar uchun</h3><p>10 ta tayyor dars ishlanmasi, PDF, video va tarqatma materiallar.</p><span class="go">Darslarga o‘tish →</span></a>
+<a class="pl" href="#multfilmlar" style="background:#c23440"><svg class="p" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw)"/></svg><span class="k" style="position:relative;color:#ffe2a8">Bolalar uchun</span><h3>Ezgulik mahallasi</h3><p>Besh do‘st va hikoyachi buvi haqida multfilm va komikslar seriyasi.</p><span class="go">Qahramonlar bilan tanishish →</span></a>
+<a class="pl" href="#ota-onalar" style="background:#1a9c9c"><svg class="p" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw)"/></svg><span class="k" style="position:relative;color:#fff3c9">Oila uchun</span><h3>Ota-onalar uchun</h3><p>Uyda bola bilan birga bajariladigan 10 ta oddiy topshiriq.</p><span class="go">Topshiriqlarni ko‘rish →</span></a>
+</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap feat">
+<img src="img/kitob.png" alt="«Ezgulik saboqlari» kitobi muqovasi" width="414" height="585">
+<div><div class="k" style="color:var(--pom)">Yangi nashr</div><h3>«Ezgulik saboqlari» o‘qituvchi kitobi</h3>
+<p style="max-width:44em">Halollik, adolat, mehr-oqibat va bag‘rikenglik bo‘yicha 10 ta dars. Har bir dars o‘yin, hikoya va guruh ishi orqali o‘tiladi, ustozga maslahat, oila bilan topshiriq va xalq hikmati bilan to‘ldirilgan.</p>
+<div class="nums"><div><b>10</b><span>dars ishlanmasi</span></div><div><b>32</b><span>bet</span></div><div><b>7</b><span>milliy qadriyat</span></div><div><b>6</b><span>hayotiy ko‘nikma</span></div></div>
+<div class="btns"><a class="cta" href="pdf/ezgulik-saboqlari-kitob.pdf" target="_blank" rel="noopener">PDF ni ochish</a><a class="cta o" href="#oqituvchilar" style="color:var(--lap2)">Darslar bo‘yicha ko‘rish</a></div></div>
+</div></section>
+<section class="band soft"><div class="wrap">
+<div class="head"><div><h2>Biz tarbiyalaydigan qadriyatlar</h2></div></div>
+<div class="vals" id="vals"></div>
+</div></section>
+</main>
+
+<!-- O'QITUVCHILAR -->
+<main class="page" id="p-oqituvchilar">
+<section class="ph band" style="--c:#16408f"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gh)"/></svg><div class="wrap">
+<div class="crumb"><a href="#bosh">Bosh sahifa</a> › O‘qituvchilar uchun</div>
+<h1>O‘qituvchilar uchun vositalar</h1>
+<p>6–12 yoshli bolalar bilan ishlaydigan o‘qituvchilar va tarbiyachilar uchun tayyor dars ishlanmalari. Har bir darsning PDF fayli tayyor, video darsi va «Ezgulik mahallasi» komiksi tez orada qo‘shiladi. Darslarni maktabda, to‘garakda yoki maktabdan tashqari mashg‘ulotlarda qo‘llash mumkin.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="feat sm" style="margin-bottom:36px">
+<img src="img/kitob.png" alt="Kitob muqovasi" width="414" height="585">
+<div><h3 style="font-size:28px">Barcha darslar bitta kitobda</h3><p>So‘zboshi, foydalanish yo‘riqnomasi, qadriyatlar xaritasi, 10 ta dars, atamalar lug‘ati va kuzatuv varaqasi.</p><a class="cta" href="pdf/ezgulik-saboqlari-kitob.pdf" target="_blank" rel="noopener">To‘liq kitob (PDF, 1,8 MB)</a></div>
+</div>
+<div class="head"><div><h2>Dars ishlanmalari</h2></div><span style="color:var(--mute)" id="cnt"></span></div>
+<div class="filters"><label for="q" style="position:absolute;left:-9999px">Qidirish</label><input id="q" type="search" placeholder="Dars, qadriyat yoki mavzu bo‘yicha qidiring"><div class="seg" id="ages"></div></div>
+<div class="seg" id="vf" style="margin-bottom:22px"></div>
+<div class="grid" id="list"></div>
+</div></section>
+<section class="band soft"><div class="wrap">
+<div class="head"><div><h2>Dars qanday tuzilgan</h2><p>Har bir dars uch bosqichdan iborat. Vaqt yetmasa, bosqichlarni alohida kunlarga bo‘lish mumkin.</p></div></div>
+<div class="steps3" id="how"></div>
+<div class="vals" id="boxes" style="margin-top:18px"></div>
+</div></section>
+</main>
+
+<!-- DARS -->
+<main class="page" id="p-dars"></main>
+
+<!-- MULTFILMLAR -->
+<main class="page" id="p-multfilmlar">
+<section class="ph band" style="--c:#c23440"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw2)"/></svg><div class="wrap">
+<div class="crumb"><a href="#bosh">Bosh sahifa</a> › Multfilm va komikslar</div>
+<h1 id="sname"></h1><p id="sabout"></p></div></section>
+<section class="band"><div class="wrap">
+<div class="head"><div><h2>Qahramonlar</h2></div></div>
+<div class="chars" id="chars"></div>
+</div></section>
+<section class="band soft"><div class="wrap">
+<div class="head"><div><h2>Qismlar</h2><p>Har bir qism multfilm va komiks ko‘rinishida chiqadi. Ostidagi havola mos darsga olib boradi.</p></div></div>
+<div class="eps" id="eps"></div>
+</div></section>
+</main>
+
+<!-- O'YINLAR -->
+<main class="page" id="p-oyinlar">
+<section class="ph band" style="--c:#a8761c"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw2)"/></svg><div class="wrap">
+<div class="crumb"><a href="#bosh">Bosh sahifa</a> › O‘yinlar</div>
+<h1>O‘yinlar</h1><p>Sinfda doskada yoki uyda telefonda o‘ynash mumkin bo‘lgan qisqa o‘yinlar. Har bir o‘yin darslardagi qadriyatlarni mustahkamlaydi.</p></div></section>
+<section class="band"><div class="wrap">
+<div class="game"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gh)"/></svg><div class="in" id="game"></div></div>
+<div class="head" style="margin-top:44px"><div><h2>Tez orada</h2></div></div>
+<div class="vals" id="moreg"></div>
+</div></section>
+</main>
+
+<!-- OTA-ONALAR -->
+<main class="page" id="p-ota-onalar">
+<section class="ph band" style="--c:#1a9c9c"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw2)"/></svg><div class="wrap">
+<div class="crumb"><a href="#bosh">Bosh sahifa</a> › Ota-onalar uchun</div>
+<h1>Ota-onalar uchun</h1><p>«Qush uyasida ko‘rganini qiladi». Qadriyat avvalo oilada shakllanadi. Farzandingiz maktabda o‘tgan har bir darsni uyda mustahkamlash uchun oddiy topshiriqlar.</p></div></section>
+<section class="band"><div class="wrap"><div class="vals" id="fam"></div></div></section>
+</main>
+
+<!-- HAQIDA -->
+<main class="page" id="p-haqida">
+<section class="ph band" style="--c:#14213d"><svg class="pat" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gh)"/></svg><div class="wrap">
+<div class="crumb"><a href="#bosh">Bosh sahifa</a> › Loyiha haqida</div>
+<h1>Loyiha haqida</h1></div></section>
+<section class="band"><div class="wrap" style="max-width:820px" id="about"></div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+<div><h3>Ezgulik saboqlari</h3><p>Halollik, adolat va mehr-oqibat ta’limi uchun ochiq manbalar. Materiallar CC BY-SA 3.0 IGO litsenziyasi asosida erkin tarqatiladi.</p></div>
+<div><h3>Bo‘limlar</h3><a href="#oqituvchilar">O‘qituvchilar uchun</a><a href="#multfilmlar">Multfilm va komikslar</a><a href="#oyinlar">O‘yinlar</a><a href="#ota-onalar">Ota-onalar uchun</a></div>
+<div><h3>Yuklab olish</h3><a href="pdf/ezgulik-saboqlari-kitob.pdf" target="_blank" rel="noopener">To‘liq kitob (PDF)</a><a href="#haqida">Loyiha haqida</a></div>
+</div></footer>
+
+<script>
+{
+const D=__DATA__;
+const ACC=['#16408f','#1a9c9c','#c23440','#a8761c'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const store={get(k,d){try{const v=localStorage.getItem('ezg-'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ezg-'+k,JSON.stringify(v))}catch(e){}}};
+let done=store.get('done',{}),notes=store.get('notes',{});
+const $=id=>document.getElementById(id);
+const star=(n,s,f)=>{const c=s/2,p=[];for(let i=0;i<16;i++){const a=Math.PI/8*i-Math.PI/2,r=i%2?c*.78:c*.98;p.push((c+r*Math.cos(a)).toFixed(1)+','+(c+r*Math.sin(a)).toFixed(1))}return `<svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" style="flex:none;position:relative" aria-hidden="true"><polygon points="${p.join(' ')}" fill="#d9a441"/><polygon points="${p.join(' ')}" fill="${f}" transform="translate(${s*.08} ${s*.08}) scale(.84)"/><text x="${c}" y="${c+s*.11}" text-anchor="middle" font-family="Philosopher" font-weight="700" font-size="${s*.34}" fill="#fff">${n}</text></svg>`};
+const pat='<svg class="p" width="100%" height="100%" aria-hidden="true"><rect width="100%" height="100%" fill="url(#gw)"/></svg>';
+const playI='<div class="play"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M10 6l15 9-15 9z" fill="#14213d"/></svg></div>';
+const I={pdf:'<svg width="22" height="22" viewBox="0 0 20 20"><path d="M5 2h7l4 4v12H5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11h5M8 14h5" stroke="currentColor" stroke-width="1.6"/></svg>',vid:'<svg width="22" height="22" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7.5l5 2.5-5 2.5z" fill="currentColor"/></svg>',com:'<svg width="22" height="22" viewBox="0 0 20 20"><path d="M3 4h14v9H9l-4 3v-3H3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',sl:'<svg width="20" height="20" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 15v3M6 18h8" stroke="currentColor" stroke-width="1.8"/></svg>',img:'<svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="8" r="2" fill="currentColor"/><path d="M4 16l5-5 7 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',au:'<svg width="20" height="20" viewBox="0 0 20 20"><path d="M8 15V4l9-2v11" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="15" r="2.5" fill="currentColor"/><circle cx="15" cy="13" r="2.5" fill="currentColor"/></svg>'};
+const L=D.lessons.map((l,i)=>({...l,c:ACC[i%4],ep:D.series.episodes[i],pdf:`pdf/dars-${String(i+1).padStart(2,'0')}-${l.id}.pdf`}));
+
+/* bosh */
+$('vals').innerHTML=Object.entries(D.values).map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join('');
+
+/* o'qituvchilar */
+let age='Hammasi',val=null;const ages=['Hammasi','6–9 yosh','9–12 yosh','6–12 yosh'];
+function chips(){
+ $('ages').innerHTML=ages.map(a=>`<button class="chipb" data-a="${a}" aria-pressed="${a===age}">${a}</button>`).join('');
+ $('vf').innerHTML=Object.keys(D.values).map(v=>`<button class="chipb" data-v="${esc(v)}" aria-pressed="${v===val}">${esc(v)}</button>`).join('');
+}
+function list(){
+ const t=$('q').value.trim().toLowerCase();
+ const r=L.filter(l=>(age==='Hammasi'||l.age===age)&&(!val||l.values.includes(val))&&(!t||[l.title,l.theme,l.question,...l.values,...l.skills].join(' ').toLowerCase().includes(t)));
+ $('list').innerHTML=r.length?r.map(l=>`<article class="lc" style="--c:${l.c}"><a class="top" href="#dars-${l.id}">${pat}${star(l.num,58,'rgba(0,0,0,.2)')}<div><small>${esc(l.theme)}</small><h3>${esc(l.title)}</h3></div></a><div class="body"><div class="q">${esc(l.question)}</div><div class="meta"><span class="tag">${esc(l.age)}</span><span class="tag">${esc(l.time)}</span>${l.values.map(v=>`<span class="tag v">${esc(v)}</span>`).join('')}</div>${done[l.id]?'<div class="done">✓ Siz bu darsni o‘tgansiz</div>':''}<div class="res"><a href="${l.pdf}" target="_blank" rel="noopener">${I.pdf}Dars PDF</a><span title="Tez orada">${I.vid}Video</span><span title="Tez orada">${I.com}Komiks</span></div></div></article>`).join(''):'<div class="empty">Bu shartlarga mos dars topilmadi. Filtrlarni o‘zgartirib ko‘ring.</div>';
+ $('cnt').textContent=r.length+' ta dars';chips();
+}
+$('ages').addEventListener('click',e=>{const b=e.target.closest('button');if(b){age=b.dataset.a;list()}});
+$('vf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){val=val===b.dataset.v?null:b.dataset.v;list()}});
+$('q').addEventListener('input',list);
+const HC=['#16408f','#1a9c9c','#c23440'];
+$('how').innerHTML=D.howto.map((h,i)=>`<div style="background:${HC[i]}"><b>${esc(h[0])}</b>${esc(h[1])}</div>`).join('');
+$('boxes').innerHTML=D.boxes.map(b=>`<div><b>${esc(b[0])}</b>${esc(b[1])}</div>`).join('');
+
+/* dars */
+function lesson(id){
+ const i=L.findIndex(l=>l.id===id);if(i<0)return false;const l=L[i],pv=L[i-1],nx=L[i+1];
+ const st=(k,n)=>`<div class="sec"><h2>${n}<span>${l[k].mins} daqiqa</span></h2><ol class="st">${l[k].steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`;
+ const M=[['Tarqatma varaq',I.pdf],['Taqdimot slaydlari',I.sl],['Rasm va vaziyat kartochkalari',I.img],['Audio hikoya',I.au]];
+ $('p-dars').innerHTML=`<section class="ph lh band" style="--c:${l.c}"><svg class="pat" width="100%" height="100%" style="opacity:.16"><rect width="100%" height="100%" fill="url(#gw)"/></svg><div class="wrap"><div class="crumb"><a href="#bosh">Bosh sahifa</a> › <a href="#oqituvchilar">O‘qituvchilar uchun</a> › ${l.num}-dars</div><div class="row">${star(l.num,84,'rgba(0,0,0,.2)')}<div><div style="font-weight:600;opacity:.92">${esc(l.theme)}</div><h1>${esc(l.title)}</h1></div></div><div class="kq">${esc(l.question)}</div></div></section>
+ <section class="band" style="--c:${l.c}"><div class="wrap lgrid"><div>
+ <div class="video"><svg class="p" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gw)"/></svg><div class="in">${playI}<b>«${esc(l.ep)}» — video tez orada</b><span>«Ezgulik mahallasi» seriyasining shu darsga mos qismi</span></div></div>
+ <div class="sec"><h2>Dars maqsadlari</h2><p style="margin:0 0 8px;font-weight:700">Dars oxirida o‘quvchi:</p><ul>${l.objectives.map(o=>`<li>${esc(o)}</li>`).join('')}</ul><p style="max-width:70ch">${esc(l.overview)}</p></div>
+ ${st('start','Boshlaymiz')}${st('learn','O‘rganamiz')}${st('reflect','Mulohaza qilamiz')}
+ ${l.extra?`<div class="story"><h3>${esc(l.extra.title)}</h3>${l.extra.text.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`:''}
+ <div class="box" style="background:color-mix(in srgb,#1a9c9c 13%,transparent)"><h3 style="color:light-dark(#127a7a,#7fe0dc)">Ustozga maslahat</h3><ul>${l.guide.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>
+ <div class="box" style="background:color-mix(in srgb,#c23440 10%,transparent)"><h3 style="color:light-dark(#c23440,#ff9aa2)">Oila bilan</h3><p>${esc(l.family)}</p></div>
+ <div class="box" style="background:color-mix(in srgb,#d9a441 16%,transparent)"><h3 style="color:light-dark(#8a5f12,#f3c873)">Qo‘shimcha faoliyat</h3><p>${esc(l.extension)}</p></div>
+ <div class="pn">${pv?`<a href="#dars-${pv.id}">← ${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#dars-${nx.id}">${esc(nx.title)} →</a>`:''}</div>
+ </div><aside>
+ <div class="card"><a class="pdfc" href="${l.pdf}" target="_blank" rel="noopener"><img src="img/${l.id}.png" alt="Dars PDF sahifasi" width="496" height="702" loading="lazy"><div><b>Dars ishlanmasi (PDF)</b><span style="color:var(--mute);font-size:14px">Chop etish uchun tayyor</span></div></a></div>
+ <div class="card"><div class="m"><small>Yosh</small>${esc(l.age)}</div><div class="m"><small>Davomiyligi</small>${esc(l.time)}</div><div class="m"><small>Qadriyatlar</small><div class="meta">${l.values.map(v=>`<span class="tag v">${esc(v)}</span>`).join('')}</div></div><div class="m"><small>Ko‘nikmalar</small><div class="meta">${l.skills.map(v=>`<span class="tag">${esc(v)}</span>`).join('')}</div></div><div class="m" style="margin:0"><small>Kerakli materiallar</small><ul style="margin:4px 0 0;padding-left:18px">${l.materials.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div></div>
+ <div class="prov"><svg class="p" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#gg)"/></svg><div class="in"><small>Hikmat</small><q>${esc(l.proverb[0].replace(/\.$/,''))}</q><span>${esc(l.proverb[1])}</span></div></div>
+ <div class="card"><h4>Qo‘shimcha materiallar</h4><div class="mat"><i>${I.com}</i><span>Komiks: «${esc(l.ep)}»</span><b class="soon">Tez orada</b></div>${M.map(m=>`<div class="mat"><i>${m[1]}</i><span>${m[0]}</span><b class="soon">Tez orada</b></div>`).join('')}</div>
+ <div class="card"><h4>Mening sinfim</h4><label class="chk"><input type="checkbox" id="dn" ${done[l.id]?'checked':''}> Bu darsni o‘tdim</label><label for="nt" style="font-weight:700;font-size:14px;display:block;margin:8px 0 6px">Eslatmalarim</label><textarea id="nt" placeholder="Sinfda nima yaxshi o‘tdi, keyingi safar nimani o‘zgartirasiz?">${esc(notes[l.id]||'')}</textarea><small style="color:var(--mute)">Faqat shu qurilmada saqlanadi</small></div>
+ </aside></div></section>`;
+ $('dn').addEventListener('change',e=>{done[l.id]=e.target.checked;store.set('done',done)});
+ $('nt').addEventListener('input',e=>{notes[l.id]=e.target.value;store.set('notes',notes)});
+ return true;
+}
+
+/* multfilm */
+$('sname').textContent='«'+D.series.name+'»';$('sabout').textContent=D.series.about;
+const face=(n,c,old)=>`<svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="53" fill="${c}"/><circle cx="55" cy="55" r="46" fill="none" stroke="#d9a441" stroke-width="2" stroke-dasharray="3 4"/><circle cx="55" cy="60" r="27" fill="#f2cfa8"/>${old?'<path d="M26 58q4-34 29-34t29 34q-6-20-29-20t-29 20z" fill="#fff"/><path d="M28 56q-3 26 10 34" stroke="#fff" stroke-width="6" fill="none"/>':n%2?'<path d="M30 52q2-22 25-22t25 22q-10-8-25-8t-25 8z" fill="#2a1a12"/><path d="M28 48 55 30l27 18z" fill="#14213d"/><path d="M34 44h42" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>':'<path d="M28 60q-2-30 27-30t27 30q-4-16-27-18q-23 2-27 18z" fill="#2a1a12"/><path d="M30 62q-4 20 4 30M80 62q4 20-4 30" stroke="#2a1a12" stroke-width="7" fill="none" stroke-linecap="round"/>'}<circle cx="45" cy="62" r="3" fill="#14213d"/><circle cx="65" cy="62" r="3" fill="#14213d"/><path d="M47 72q8 7 16 0" stroke="#14213d" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="39" cy="70" r="4" fill="#e89a8a" opacity=".6"/><circle cx="71" cy="70" r="4" fill="#e89a8a" opacity=".6"/></svg>`;
+const boy={Sardor:1,Doniyor:1,Bobur:1};
+$('chars').innerHTML=D.series.chars.map(c=>`<div class="ch">${face(boy[c[0]]?1:0,c[3],c[0].includes('buvi'))}<b>${esc(c[0])}</b><small>${esc(c[1])}</small><p>${esc(c[2])}</p></div>`).join('');
+$('eps').innerHTML=L.map(l=>`<div class="ep" style="--c:${l.c}"><div class="v">${pat}${playI}</div><div class="t"><b>${l.num}-qism. ${esc(l.ep)}</b><div><a href="#dars-${l.id}">${esc(l.title)} darsi</a><span class="soon">Tez orada</span></div></div></div>`).join('');
+
+/* o'yin */
+const Q=D.quiz;let gi=0,gs=0,ans=false;
+function game(){
+ const g=$('game');
+ if(gi>=Q.length){g.innerHTML=`<h2 style="font-size:36px">Barakalla!</h2><p class="lead" style="margin:12px auto">Siz ${Q.length} ta vaziyatdan ${gs} tasida to‘g‘ri yo‘lni tanladingiz.</p><p>«Nima eksang, shuni o‘rasan»</p><button class="cta" id="again">Qaytadan o‘ynash</button>`;$('again').onclick=()=>{gi=0;gs=0;game()};return}
+ const [t]=Q[gi];ans=false;
+ g.innerHTML=`<div class="k">O‘yin · 6–10 yosh</div><h2 style="font-size:clamp(30px,4vw,42px)">To‘g‘ri yo‘l</h2><p style="margin:8px 0 0">Vaziyatni o‘qing. Bu to‘g‘ri ishmi yoki noto‘g‘ri?</p><div class="bar"><i style="width:${gi/Q.length*100}%"></i></div><div class="card">${esc(t)}</div><div class="bt"><button id="gy" style="background:#1a9c9c">To‘g‘ri ish</button><button id="gn" style="background:#c23440">Noto‘g‘ri ish</button></div><div class="fb" id="fb"><span class="sc">Ball: ${gs} / ${Q.length}</span></div>`;
+ const pick=v=>{if(ans)return;ans=true;const ok=v===Q[gi][1];if(ok)gs++;$('fb').innerHTML=`<div style="font:700 20px Philosopher,serif;color:${ok?'#9ff0e8':'#ffc2c7'}">${ok?'To‘g‘ri!':'Yana bir o‘ylab ko‘raylik.'}</div><div>${esc(Q[gi][2])}</div><button class="cta" id="gnx" style="margin-top:12px">Keyingi</button>`;$('gnx').onclick=()=>{gi++;game()};$('gnx').focus()};
+ $('gy').onclick=()=>pick(true);$('gn').onclick=()=>pick(false);
+}
+game();
+$('moreg').innerHTML=[['Adolat tarozusi','Pallalarni teng qiling: har bir vaziyatni «halol» yoki «nohaq» pallaga joylang.'],['Internet sayohati','Notanish xabarlar, tekin sovg‘alar va shubhali havolalar orasidan xavfsiz yo‘l toping.'],['Suzana yasa','Har bir qadriyat uchun naqsh bo‘lagini to‘plab, sinfning umumiy suzanasini yarating.'],['Mahalla quramiz','Qoidalarni birga kelishib, ahil va adolatli mahalla barpo eting.']].map(g=>`<div><b>${g[0]}</b>${g[1]}<div style="margin-top:10px"><span class="soon">Tez orada</span></div></div>`).join('');
+
+/* ota-onalar */
+$('fam').innerHTML=L.map(l=>`<div style="border-top:5px solid ${l.c}"><small style="font-weight:800;color:var(--mute)">${l.num}-dars · ${esc(l.age)}</small><b>${esc(l.title)}</b><p style="margin:6px 0 10px">${esc(l.family)}</p><span class="tag" style="background:color-mix(in srgb,${l.c} 14%,transparent)">«${esc(l.proverb[0].replace(/\.$/,''))}»</span></div>`).join('');
+
+/* haqida */
+$('about').innerHTML=D.intro.map(([t,ps],i)=>`<h2 style="font-size:${i?28:36}px;color:var(--lap2);margin:${i?'32px':'0'} 0 12px">${esc(t==='Aziz ustoz!'?'Loyiha maqsadi':t)}</h2>${ps.map(p=>`<p style="font-size:17px">${esc(p)}</p>`).join('')}`).join('')+`<div class="box" style="background:var(--soft);margin-top:32px"><h3 style="color:var(--lap2)">Manba va litsenziya</h3><p>${esc(D.credit)}</p></div>`;
+
+/* router */
+const PAGES=['bosh','oqituvchilar','multfilmlar','oyinlar','ota-onalar','haqida'];
+function route(){
+ let h=location.hash.slice(1)||'bosh',p=h;
+ if(h.startsWith('dars-')){p=lesson(h.slice(5))?'dars':'oqituvchilar'}
+ else if(!PAGES.includes(h))p='bosh';
+ document.querySelectorAll('.page').forEach(e=>e.classList.toggle('on',e.id==='p-'+p));
+ document.querySelectorAll('.menu a').forEach(a=>a.classList.toggle('cur',a.dataset.p===(p==='dars'?'oqituvchilar':p)));
+ if(p==='oqituvchilar')list();
+ $('menu').classList.remove('open');$('mt').setAttribute('aria-expanded','false');
+ window.scrollTo(0,0);
+}
+$('mt').addEventListener('click',()=>{const o=$('menu').classList.toggle('open');$('mt').setAttribute('aria-expanded',o)});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

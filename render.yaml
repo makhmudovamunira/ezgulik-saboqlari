@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ezgulik-saboqlari
+    runtime: static
+    staticPublishPath: .
+    buildCommand: echo "Statik sayt, yig'ish shart emas"
+    headers:
+      - path: /pdf/*
+        name: Content-Type
+        value: application/pdf
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
